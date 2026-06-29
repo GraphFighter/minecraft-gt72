@@ -1,4 +1,4 @@
-
+anime card collection secret Script is the best anime card collection Script, featuring silent aim and anti-ban. Safe and powerful for all your needs.
 
 
 
